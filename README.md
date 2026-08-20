@@ -1,16 +1,52 @@
-# React + Vite
+# 🔐 PassOP – Password Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+PassOP is a simple and clean password manager built with React.
 
-Currently, two official plugins are available:
+It lets you save your website login details in one place, so you don't have to remember every password manually. The project is designed as a simple frontend password manager and stores the saved credentials locally in the user's browser.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- 🔐 Save website passwords
+- 🌐 Store website URLs
+- 👤 Save usernames
+- 👁️ Show or hide passwords
+- 📋 Easily manage saved credentials
+- 🗑️ Delete saved passwords
+- 💾 Data is stored in the browser's LocalStorage
+- 📱 Responsive and clean interface
+- 🔔 Toast notifications for user actions
+- ⚡ Fast and lightweight React application
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the Oxlint configuration
+- **React** – UI development
+- **Vite** – Development and build tool
+- **Tailwind CSS** – Styling
+- **JavaScript** – Application logic
+- **React Toastify** – Notifications
+- **UUID** – Unique IDs for saved passwords
+- **LocalStorage** – Local data storage
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 📸 How It Works
+
+1. Enter the website URL.
+2. Enter your username.
+3. Enter your password.
+4. Click **Save**.
+5. Your credentials will appear in the **Your Passwords** section.
+6. You can view, manage, or delete your saved credentials whenever you need.
+
+## 💾 Data Storage
+
+This project uses the browser's **LocalStorage** to save password data.
+
+This means your saved passwords are stored locally in the browser you are using rather than being shared between different users or browsers.
+
+> **Note:** This project is made for learning and personal use. It should not be treated as a production-grade password manager for storing highly sensitive passwords.
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/ayush19-code/password-manager.git
